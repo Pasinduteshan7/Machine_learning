@@ -21,6 +21,12 @@ venv.bak/
 *.pth
 *.onnx
 
+# Compressed archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
 # OS / IDE
 .DS_Store
 Thumbs.db
