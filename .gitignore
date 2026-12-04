@@ -14,12 +14,14 @@ ENV/
 env.bak/
 venv.bak/
 
-# Data / Model caches
+# Data / Model weights & caches
 *.pkl
 *.h5
+*.keras
 *.pt
 *.pth
 *.onnx
+*.tflite
 
 # Compressed archives
 *.zip
@@ -27,8 +29,19 @@ venv.bak/
 *.rar
 *.7z
 
+# Large media / raw microscopy stacks
+*.tif
+*.tiff
+*.nii
+*.nii.gz
+*.mp4
+
 # OS / IDE
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+
+# Local reference & personal folders (DO NOT PUSH)
+gitignore this/
+python_for_microscopists-master/
